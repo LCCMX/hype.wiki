@@ -33,6 +33,10 @@ Así es como deberia de ser la estructura de tu carpeta.
 
 [Ejemplo - Basico 01v2](https://www.openprocessing.org/sketch/658752)
 
+### HYPE como pde
+
+Aqui esta la libreria [HYPE](https://github.com/LCCMX/hype/tree/master/HYPE_LIBRARY)
+
 ## Sintaxis
 HYPE tiene formas distintas de ser codificado. 
 
