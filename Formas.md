@@ -11,9 +11,9 @@ HYPE por su lado también las tiene, su única diferencia es que funcionan como 
 
 ### HRect
 
-Su declaracion se comienza como la de un objeto, primero con `HRect` (la clase a la que esta sujeta), después el nombre del objeto `rect1`, seguido de `= new` para establecer que es y por ultimo, de nuevo, `HRect()`. Una nota importante es que cuando la forma es declarada, en los paréntesis de `HRect()` puedes establecer el ancho y largo de ella. Sin embargo, también lo puedes hacer cuando estés escribiendo sus propiedades. 
+Su declaracion se comienza como la de un objeto, primero con `HRect` (la clase a la que esta sujeta), después el nombre del objeto `nombreDelObjeto`, seguido de `= new` para establecer que es y por ultimo, de nuevo, `HRect()`. Una nota importante es que cuando la forma es declarada, en los paréntesis de `HRect()` puedes establecer el ancho y largo de ella. Sin embargo, también lo puedes hacer cuando estés escribiendo sus propiedades. 
 
-    HRect rect1 = new HRect(ancho, largo);
+    HRect nombreDelObjeto = new HRect(ancho, largo);
 
 #### Ejemplo
 
@@ -21,9 +21,9 @@ Su declaracion se comienza como la de un objeto, primero con `HRect` (la clase a
 
 ### HEllipse
 
-Sigue el mismo principio que `HRect`, solo que cambiamos la palabra despues de la **H** por `Ellipse`.
+Sigue el mismo principio que `HRect`, solo que cambiamos la palabra después de la **H** por `Ellipse`.
 
-    HEllipse ellip1 = new HEllipse(ancho, largo);
+    HEllipse nombreDelObjeto = new HEllipse(ancho, largo);
 
 #### Ejemplo
 
