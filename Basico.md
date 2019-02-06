@@ -17,7 +17,7 @@ HYPE como cualquier librería con distintos propósitos, tiende distintas formas
 
 #### Ejemplo
 
-[Ejemplo - Basico 1](https://github.com/LCCMX/hype/blob/master/HYPE/Basicos/Basico_1/Basico_1.pde)
+[Ejemplo - Basico 1](https://github.com/LCCMX/hype/blob/master/HYPE/Basico/Basico01/Basico01.pde)
 
 ## v2
 
@@ -31,7 +31,7 @@ Así es como deberia de ser la estructura de tu carpeta.
 
 #### Ejemplo
 
-[Ejemplo - Basico 01v2](https://www.openprocessing.org/sketch/658752)
+[Ejemplo - Basico 02](https://www.openprocessing.org/sketch/658752)
 
 ### HYPE como pde
 
@@ -120,4 +120,4 @@ El mismo tipo de sintaxis se puede utilizar en "horizontal", es decir que puedes
 
 #### Ejemplo
 
-[Ejemplo - Basico 2](https://www.openprocessing.org/sketch/658786)
+[Ejemplo - Basico 03](https://www.openprocessing.org/sketch/658786)
