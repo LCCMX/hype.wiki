@@ -31,7 +31,7 @@ A diferencia, en HYPE la funcion esta ligada con `anchorAt()`, que significa: "f
 
 ### Ejemplo
 
-[Ejemplo - Localización 01](https://www.openprocessing.org/sketch/662024)
+[Ejemplo - Básico 08](https://www.openprocessing.org/sketch/662024)
 
 ## Rotación
 
@@ -54,4 +54,4 @@ La rotación se realiza en orientación de _derecha a izquierda_ cuando el valor
 
 ### Ejemplo
 
-[Ejemplo - Localización 02](https://www.openprocessing.org/sketch/662606)
+[Ejemplo - Basico 09](https://www.openprocessing.org/sketch/662606)
