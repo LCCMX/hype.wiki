@@ -39,3 +39,36 @@ Por ultimo en la caracteristica de `fill()` o `stroke()` vamos a utilizar la lla
 ### Ejemplo
 
 [Ejemplo - Basico 12](https://www.openprocessing.org/sketch/665766)
+
+## Pixel Colorist
+
+Otras de las opciones de colores que HYPE nos trae esta relacionada con imágenes. Al declarar la imagen, podemos establecer que queremos hacer con ella. Si queremos solo el color de sus pixeles, sus contornos o utilizar un `random()` para que coloree al azar pero solo con los colores que existen en la imagen. 
+
+Para utilizar esta herramienta primero tenemos que hacer una declaracion objeto, `HPixelColorist nombreDelObjeto;` al principio del código.
+
+    HPixelColorist colors;
+
+Dentro de `setup()` inicializaremos el objeto y enlazaremos la imagen para que sea utilizada por la clase `HPixelColorist`. 
+
+    colors = new HPixelColorist("nombredelaimagen.jpg");
+
+Si queremos, después de el paréntesis podemos establecer que solo utilicemos el relleno`.fillOnly()` o el contorno `.strokeOnly()`.
+
+    colors = new HPixelColorist("nombredelaimagen.jpg").fillOnly(); //Solo utilizar para rellenar
+    colors = new HPixelColorist("nombredelaimagen.jpg").strokeOnly(); //Solo utilizar para los contornos
+
+Al final de haber declarado la forma que se va utilizar y sus caracteristicas, agregamos esta linea de codigo `colors.applyColor(nombredelobjetodelaforma);`
+
+    HRect d = new HRect();
+      d
+      .noStroke()
+      .size(int(random(5,10)) )
+      .rotate(int(random(360)))
+      .loc(int(random(width)),int(random(height)))
+      .anchorAt(H.CENTER)
+      ;
+     colors.applyColor(d); // Aplicar los colores de la imagen a esta forma
+
+### Ejemplo
+
+[Ejemplo - Basico 13](https://github.com/LCCMX/hype/tree/master/HYPE/Basico/Basico13)
