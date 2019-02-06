@@ -20,4 +20,4 @@ También puedes darles características especificas, como que la fuente sea de c
 
 ### Ejemplo 
 
-[Ejemplo - Texto 01](https://www.openprocessing.org/sketch/662821)
+[Ejemplo - Básico 10](https://www.openprocessing.org/sketch/662821)
