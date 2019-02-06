@@ -17,7 +17,7 @@ Su declaracion se comienza como la de un objeto, primero con `HRect` (la clase a
 
 #### Ejemplo
 
-[Ejemplo - Formas 01](https://www.openprocessing.org/sketch/661950)
+[Ejemplo - Basico 04](https://www.openprocessing.org/sketch/661950)
 
 ### HEllipse
 
@@ -27,4 +27,4 @@ Sigue el mismo principio que `HRect`, solo que cambiamos la palabra después de 
 
 #### Ejemplo
 
-[Ejemplo - Formas 02](https://www.openprocessing.org/sketch/661967)
+[Ejemplo - Basico 06](https://www.openprocessing.org/sketch/661967)
