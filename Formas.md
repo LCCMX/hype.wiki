@@ -27,4 +27,4 @@ Sigue el mismo principio que `HRect`, solo que cambiamos la palabra después de 
 
 #### Ejemplo
 
-[Ejemplo - Basico 06](https://www.openprocessing.org/sketch/661967)
+[Ejemplo - Basico 05](https://www.openprocessing.org/sketch/661967)
