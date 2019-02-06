@@ -51,7 +51,7 @@ Así tienes mas orden y evitas problemas de funcionamiento en tu código.
 
 ## Ejemplo
 
-[Ejemplo - Imagen 01](https://github.com/LCCMX/hype/tree/master/HYPE/Basicos/Graficos/Imagen_01)
+[Ejemplo - Basico 06](https://github.com/LCCMX/hype/tree/master/HYPE/Basico/Basico06)
 
 # Tint
 
@@ -69,4 +69,4 @@ Dentro de los paréntesis puedes escribir
 
 ## Ejemplo
 
-[Ejemplo - Tinte 01](https://github.com/LCCMX/hype/tree/master/HYPE/Basicos/Graficos/Tinte_01)
+[Ejemplo - Basico 07](https://github.com/LCCMX/hype/blob/master/HYPE/Basico/Basico07/Basico07.pde)
